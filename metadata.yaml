@@ -2,4 +2,4 @@ name: astrbot_plugin_shicao
 desc: 大衍蓍草卜筮法——模拟《周易·系辞上传》所载「大衍之数五十，其用四十有九」的完整起卦流程，三变成爻、六爻成卦，自动推演本卦与变卦（之卦），并附卦辞、彖传、大象传、爻辞供解卦参考。
 version: v1.0.0
 author: Buddy
-repo: https://github.com/yuweitk/astrbot_plugin_64gua
+repo: https://github.com/Sugarfishing/astrbot_plugin_shicao.git
